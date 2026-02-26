@@ -1,0 +1,337 @@
+{\rtf1\ansi\ansicpg1252\deff0\nouicompat\deflang1033{\fonttbl{\f0\fswiss\fprq2\fcharset0 Calibri;}{\f1\fnil\fcharset1 Cambria Math;}{\f2\fnil\fcharset1 Segoe UI Symbol;}{\f3\fswiss\fprq2\fcharset0 Segoe UI Emoji;}{\f4\fnil\fcharset0 Calibri;}{\f5\fnil\fcharset2 Symbol;}}
+{\colortbl ;\red0\green0\blue0;\red0\green0\blue255;\red5\green99\blue193;}
+{\*\generator Riched20 10.0.22621}{\*\mmathPr\mmathFont1\mwrapIndent1440 }\viewkind4\uc1 
+\pard\widctlpar\fi-10\li-5\sa157\sl252\slmult1\cf1\kerning2\b\f0\fs32\lang16393              C PROGRAMMING MINI PROJECT DOCUMENTATION \b0\fs28\par
+\b\fs32                                                    REPORT \b0\fs28\par
+
+\pard\widctlpar\sa157\sl252\slmult1\b\fs32  \b0\fs28\par
+
+\pard\widctlpar\li-5\sa116\sl252\slmult1\cf0\b\fs32 PROJECT TITLE :  \b0\fs24 TIC-TAC-TOE\b  \b0\par
+
+\pard\widctlpar\li-5\sa165\sl252\slmult1\b STUDENT NAME      :  \b0 SAMEENA M\b  \b0\par
+\b REGISTER NUMBER :  \b0 921724115036 \par
+
+\pard\widctlpar\li-5\ri15\sa160\sl276\slmult1\b DEPARTMENT           :  \b0 COMPUTER SCIENCE AND DESIGN\b  \b0\par
+\b COLLEGE NAME        :  \b0 SETHU INSTITUTE OF TECHNOLOGY \par
+
+\pard\widctlpar\li-5\sa165\sl252\slmult1\b COURSE                      :  \b0 PROGRAMMING IN C \par
+\b TRAINER NAME        :  \b0 BALAJI \par
+\b SUBMISSION DATE   :  \b0 26/02/2026\b  \b0\par
+
+\pard\widctlpar\sa204\sl252\slmult1\b  \b0\par
+
+\pard\widctlpar\li-5\sa116\sl252\slmult1\b\fs32\par
+ABSTRACT: \b0\fs24\par
+
+\pard\widctlpar\sa190\sl252\slmult1\b\fs32                   \b0\fs24 The Tic Tac Toe game is a simple console-based application developed using the C programming language. It is a two-player game played on a 3\'d73 grid. Players take turns marking the spaces with \lquote X\rquote  and \lquote O\rquote . The program checks for winning conditions after each move. If a player places three symbols in a row, column, or diagonal, they win the game. If all nine positions are filled without a winner, the game is declared a draw. This project helps in understanding arrays, loops, functions, and conditional statements in C. \par
+
+\pard\widctlpar\sa204\sl252\slmult1\b  \b0\par
+
+\pard\widctlpar\li-5\sa80\sl252\slmult1\b\fs32 INTRODUCTION : \b0\fs24\par
+
+\pard\widctlpar\sa162\sl252\slmult1 Tic Tac Toe is a simple and popular two-player strategy game played on a 3\'d73 grid. The game is designed and implemented using the C programming language as a console-based application. In this project, two players take turns entering their moves, marking the grid with symbols \lquote X\rquote  and \lquote O\rquote . The program checks for winning conditions after every move and declares the result accordingly\b . \b0\par
+This project helps beginners understand basic programming concepts such as arrays, loops, conditional statements, and functions. It also improves logical thinking and problem-solving skills through game development. \par
+
+\pard\widctlpar\li-5\sa116\sl252\slmult1\b\fs32 OBJECTIVES :\b0  \fs24\par
+
+\pard{\pntext\f5\'B7\tab}{\*\pn\pnlvlblt\pnf5\pnindent0{\pntxtb\'B7}}\widctlpar\fi-361\li721\ri15\sa164\sl252\slmult1 To develop a simple console-based Tic Tac Toe game using C programming. \par
+{\pntext\f5\'B7\tab}To understand and implement two-dimensional arrays. \par
+{\pntext\f5\'B7\tab}To practice the use of loops and conditional statements. \par
+{\pntext\f5\'B7\tab}To apply functions for modular programming. \par
+{\pntext\f5\'B7\tab}To implement game logic for checking win and draw conditions. \par
+{\pntext\f5\'B7\tab}To improve problem-solving and logical thinking skills\b . \b0\par
+
+\pard\widctlpar\sa162\sl252\slmult1\b  \b0\par
+
+\pard\widctlpar\sa160\sl276\slmult1\fs28\par
+\fs32 TOOLS AND TECHNOLOGIES : \par
+
+\pard\widctlpar\li-5\sa165\sl252\slmult1\b\fs24\par
+Tools : \b0\par
+
+\pard{\pntext\f5\'B7\tab}{\*\pn\pnlvlblt\pnf5\pnindent0{\pntxtb\'B7}}\widctlpar\fi-361\li721\ri15\sa164\sl252\slmult1 C Programming Language \par
+{\pntext\f5\'B7\tab}GCC / Turbo C Compiler \par
+{\pntext\f5\'B7\tab}Code::Blocks / VS Code / Dev C++ \par
+{\pntext\f5\'B7\tab}Command Prompt / Terminal \par
+
+\pard\widctlpar\sa166\sl252\slmult1\b  \b0\par
+
+\pard\widctlpar\li-5\sa165\sl252\slmult1\b Technology : \b0\par
+
+\pard{\pntext\f5\'B7\tab}{\*\pn\pnlvlblt\pnf5\pnindent0{\pntxtb\'B7}}\widctlpar\fi-361\li721\ri15\sa164\sl252\slmult1 Structured Programming \par
+{\pntext\f5\'B7\tab}Two-Dimensional Arrays \par
+{\pntext\f5\'B7\tab}Functions \par
+{\pntext\f5\'B7\tab}Loops and Conditional Statements \par
+{\pntext\f5\'B7\tab}Console-Based Application Development \par
+
+\pard\widctlpar\ri15\sa164\sl252\slmult1\par
+
+\pard\widctlpar\li-5\sa116\sl252\slmult1\b\fs32 SYSTEM REQUIREMENTS : \b0\fs24\par
+
+\pard\widctlpar\li-5\sa165\sl252\slmult1\b Hardware Requirements : \b0\par
+
+\pard{\pntext\f5\'B7\tab}{\*\pn\pnlvlblt\pnf5\pnindent0{\pntxtb\'B7}}\widctlpar\fi-361\li721\ri15\sa7\sl252\slmult1 Computer / Laptop \par
+{\pntext\f5\'B7\tab}Minimum 2 GB RAM \par
+
+\pard{\pntext\f5\'B7\tab}{\*\pn\pnlvlblt\pnf5\pnindent0{\pntxtb\'B7}}\widctlpar\fi-361\li721\ri15\sa164\sl252\slmult1 Keyboard and Monitor \par
+
+\pard\widctlpar\sa161\sl252\slmult1\b  \b0\par
+
+\pard\widctlpar\li-5\sa165\sl252\slmult1\b Software Requirements : \b0\par
+
+\pard{\pntext\f5\'B7\tab}{\*\pn\pnlvlblt\pnf5\pnindent0{\pntxtb\'B7}}\widctlpar\fi-361\li721\ri15\sa164\sl252\slmult1 C Compiler (GCC / Turbo C) \par
+{\pntext\f5\'B7\tab}Code Editor (VS Code / Code::Blocks / Dev C++) \par
+{\pntext\f5\'B7\tab}Operating System (Windows / Linux) \par
+{\pntext\f5\'B7\tab}Command Prompt / Terminal to run the program \par
+
+\pard\widctlpar\li-5\ri15\sa160\sl276\slmult1 This configuration is sufficient to develop and execute the Tic Tac Toe game successfully. \par
+
+\pard\widctlpar\ri15\sa164\sl252\slmult1\par
+
+\pard\widctlpar\sa160\sl276\slmult1\fs28\par
+
+\pard\widctlpar\li-5\sa155\sl252\slmult1\b\fs32 METHODOLOGY/ALGORITHM : \b0\fs24\par
+
+\pard 
+{\pntext\f0 1.\tab}{\*\pn\pnlvlbody\pnf0\pnindent0\pnstart1\pndec{\pntxta.}}
+\widctlpar\fi-361\li721\ri15\sa203\sl252\slmult1 Start the program. \par
+{\pntext\f0 2.\tab}Initialize the 3\'d73 game board with numbers (1\endash 9). \par
+
+\pard 
+{\pntext\f0 3.\tab}{\*\pn\pnlvlbody\pnf0\pnindent0\pnstart1\pndec{\pntxta.}}
+\widctlpar\fi-361\li721\ri15\sa204\sl252\slmult1 Display the game board to the players. \par
+
+\pard 
+{\pntext\f0 4.\tab}{\*\pn\pnlvlbody\pnf0\pnindent0\pnstart1\pndec{\pntxta.}}
+\widctlpar\fi-361\li721\ri15\sa208\sl252\slmult1 Ask Player 1 or Player 2 to enter a position. \par
+
+\pard 
+{\pntext\f0 5.\tab}{\*\pn\pnlvlbody\pnf0\pnindent0\pnstart1\pndec{\pntxta.}}
+\widctlpar\fi-361\li721\ri15\sa203\sl252\slmult1 Check if the entered position is valid and not already occupied. \par
+
+\pard 
+{\pntext\f0 6.\tab}{\*\pn\pnlvlbody\pnf0\pnindent0\pnstart1\pndec{\pntxta.}}
+\widctlpar\fi-361\li721\ri15\sa204\sl252\slmult1 Place the player\rquote s symbol (\lquote X\rquote  or \lquote O\rquote ) on the board. \par
+
+\pard 
+{\pntext\f0 7.\tab}{\*\pn\pnlvlbody\pnf0\pnindent0\pnstart1\pndec{\pntxta.}}
+\widctlpar\fi-361\li721\ri15\sa203\sl252\slmult1 Check for win conditions (rows, columns, diagonals). \par
+{\pntext\f0 8.\tab}If a player wins, display the winner and stop the game. \par
+
+\pard 
+{\pntext\f0 9.\tab}{\*\pn\pnlvlbody\pnf0\pnindent0\pnstart1\pndec{\pntxta.}}
+\widctlpar\fi-361\li721\ri15\sa201\sl252\slmult1 If all 9 moves are completed without a winner, declare the game as a draw. \par
+
+\pard 
+{\pntext\f0 10.\tab}{\*\pn\pnlvlbody\pnf0\pnindent0\pnstart1\pndec{\pntxta.}}
+\widctlpar\fi-361\li721\ri15\sa164\sl252\slmult1 End the program. \par
+
+\pard\widctlpar\ri15\sa164\sl252\slmult1\par
+\par
+
+\pard\widctlpar\li-5\sa165\sl252\slmult1\b FLOW CHART : \b0\par
+
+\pard\widctlpar\ri15\sa164\sl252\slmult1\par
+
+\pard\widctlpar\sa160\sl276\slmult1 Start\par
+  \f1\u8595?\f0\lang16393\par
+Initialize Board\par
+  \f1\u8595?\f0\lang16393\par
+Display Board\par
+  \f1\u8595?\f0\lang16393\par
+Player Enters Move\par
+  \f1\u8595?\f0\lang16393\par
+Is Move Valid?\par
+  \f1\u8595?\f0\lang16393 Yes            \f1\u8595?\f0\lang16393\par
+Place Symbol     Show Error\par
+  \f1\u8595?\f0\lang16393                 \f1\u8595?\f0\lang16393\par
+Check Win?  \f1\u8592?\f2\u9472?\u9472?\u9472?\u9472?\u9472?\u9472?\f0\lang16393\par
+  \f1\u8595?\f0\lang16393 Yes\par
+Display Winner \f1\u8594?\f0\lang16393  End\par
+  \f1\u8595?\f0\lang16393 No\par
+Check Draw?\par
+  \f1\u8595?\f0\lang16393 Yes \f1\u8594?\f0\lang16393  Display Draw \f1\u8594?\f0\lang16393  End\par
+  \f1\u8595?\f0\lang16393 No\par
+Switch Player \f1\u8594?\f0\lang16393  Repeat\par
+\par
+
+\pard\widctlpar\li-5\sa116\sl252\slmult1\b\fs32\par
+\par
+PROGRAM CODE : \b0\fs24\par
+
+\pard\widctlpar\sa161\sl252\slmult1\b  \b0\par
+
+\pard\widctlpar\li-5\ri15\sa2\sl276\slmult1 #include <stdio.h> \par
+char board[3][3] = \{\{'1','2','3'\},\{'4','5','6'\},\{'7','8','9'\}\}; \par
+
+\pard\widctlpar\li-5\ri5276\sa2\sl276\slmult1 void displayBoard() \{     printf("\\n"); \par
+
+\pard\widctlpar\li-5\ri15\sa1\sl276\slmult1     printf(" %c | %c | %c \\n", board[0][0], board[0][1], board[0][2]);     printf("---|---|---\\n"); \par
+
+\pard\widctlpar\li-5\ri15\sa3\sl276\slmult1     printf(" %c | %c | %c \\n", board[1][0], board[1][1], board[1][2]);     printf("---|---|---\\n"); \par
+
+\pard\widctlpar\li-5\ri119\sa1\sl276\slmult1     printf(" %c | %c | %c \\n", board[2][0], board[2][1], board[2][2]);     printf("\\n"); \par
+
+\pard\widctlpar\li-5\ri15\sa2\sl276\slmult1\} \par
+int checkWin() \{ \par
+
+\pard\widctlpar\li-5\ri15\sl276\slmult1     for(int i = 0; i < 3; i++) \{ \par
+
+\pard\widctlpar\li-5\ri1214\sa1\sl276\slmult1         if(board[i][0] == board[i][1] && board[i][1] == board[i][2])             return 1; \par
+
+\pard\widctlpar\li-5\ri1214\sa2\sl276\slmult1         if(board[0][i] == board[1][i] && board[1][i] == board[2][i])             return 1; \par
+
+\pard\widctlpar\li-5\ri15\sa2\sl276\slmult1     \} \par
+    if(board[0][0] == board[1][1] && board[1][1] == board[2][2])         return 1; \par
+
+\pard\widctlpar\li-5\ri1157\sl372\slmult1     if(board[0][2] == board[1][1] && board[1][1] == board[2][0])        return 1; \par
+
+\pard\widctlpar\li-5\ri15\sa2\sl276\slmult1     return 0; \par
+\} \par
+
+\pard\widctlpar\li-5\ri15\sl276\slmult1 int main() \{ \par
+
+\pard\widctlpar\li-5\ri5075\sa3\sl288\slmult1\qj     int choice, player = 1, moves = 0;     int row, col; while(1) \{         displayBoard();        if(player == 1) \par
+
+\pard\widctlpar\li-5\ri2902\sa1\sl276\slmult1             printf("Player 1 (X), Enter position (1-9): ");         else \par
+
+\pard\widctlpar\li-5\ri3366\sa3\sl288\slmult1\qj             printf("Player 2 (O), Enter position (1-9): ");         scanf("%d", &choice);         row = (choice - 1) / 3;         col = (choice - 1) % 3; \par
+
+\pard\widctlpar\li-5\ri15\sa2\sl276\slmult1   if(choice < 1 || choice > 9 || board[row][col] == 'X' || board[row][col] == 'O') \{             printf("Invalid move! Try again.\\n");             continue; \par
+        \} \par
+
+\pard\widctlpar\li-5\ri5105\sa1\sl276\slmult1         if(player == 1)             board[row][col] = 'X'; \par
+
+\pard\widctlpar\li-5\ri15\sa3\sl276\slmult1         else \par
+
+\pard\widctlpar\li-5\ri5754\sa1\sl276\slmult1             board[row][col] = 'O';         moves++;         if(checkWin()) \{             displayBoard(); \par
+
+\pard\widctlpar\li-5\ri3403\sa2\sl276\slmult1             printf(" Player %d Wins!\\n", player);             break; \par
+
+\pard\widctlpar\li-5\ri15\sa2\sl276\slmult1         \} \par
+
+\pard\widctlpar\li-5\ri5335\sa2\sl276\slmult1         if(moves == 9) \{             displayBoard();             printf("It's a Draw!\\n"); \par
+
+\pard\widctlpar\li-5\ri15\sa2\sl276\slmult1             break; \par
+
+\pard\widctlpar\li-5\ri15\sl276\slmult1         \} \par
+
+\pard\widctlpar\li-5\ri15\sa2\sl276\slmult1        player = (player == 1) ? 2 : 1; \par
+
+\pard\widctlpar\li-5\ri15\sa160\sl276\slmult1     \} \par
+
+\pard\widctlpar\li-5\ri7553\sa160\sl276\slmult1      return 0; \} \par
+
+\pard\widctlpar\sa204\sl252\slmult1  \par
+
+\pard\widctlpar\li-5\sa116\sl252\slmult1\b\fs32\par
+\par
+\par
+SAMPLE INPUT/OUTPUT : \b0\fs24\par
+
+\pard\widctlpar\li-5\sa165\sl252\slmult1\b Sample Input : \b0\par
+
+\pard\widctlpar\li-5\ri15\sl276\slmult1 Player 1 (X), Enter position (1-9): 1   \par
+
+\pard\widctlpar\li-5\ri15\sa3\sl276\slmult1 Player 2 (O), Enter position (1-9): 5   \par
+
+\pard\widctlpar\li-5\ri15\sa2\sl276\slmult1 Player 1 (X), Enter position (1-9): 2   \par
+
+\pard\widctlpar\li-5\ri4207\sa160\sl276\slmult1 Player 2 (O), Enter position (1-9): 8   \par
+Player 1 (X), Enter position (1-9): 3   \par
+
+\pard\widctlpar\sa161\sl252\slmult1\b  \b0\par
+
+\pard\widctlpar\li-5\sa165\sl252\slmult1\b Sample Output : \b0\par
+
+\pard\widctlpar\li-5\ri15\sa2\sl276\slmult1  1 | 2 | 3 \par
+---|---|--- \par
+ 4 | 5 | 6 \par
+
+\pard\widctlpar\li-5\ri7788\sa1\sl276\slmult1 ---|---|---\par
+  7 | 8 | 9 \par
+
+\pard\widctlpar\sa3\sl252\slmult1  \par
+
+\pard\widctlpar\li-5\ri15\sl276\slmult1\par
+ X | X | X \par
+
+\pard\widctlpar\li-5\ri7788\sa2\sl276\slmult1 ---|---|---  \par
+4 | O | 6 \par
+
+\pard\widctlpar\li-5\ri7788\sa1\sl276\slmult1 ---|---|--- \par
+ 7 | O | 9 \par
+
+\pard\widctlpar\sa3\sl252\slmult1  \par
+
+\pard\widctlpar\li-5\sa165\sl252\slmult1\b ->Player 1 Wins \b0\par
+
+\pard\widctlpar\sa204\sl252\slmult1\b  \b0\par
+
+\pard\widctlpar\li-5\sa116\sl252\slmult1\b\fs32\par
+RESULT : \b0\fs24\par
+
+\pard\widctlpar\sa162\sl252\slmult1                \b       \b0 The Tic Tac Toe game was successfully developed using C programming. The program correctly allows two players to play and determines the winner or draw accurately. It demonstrates the effective use of basic programming concepts like arrays, loops, and conditional statements.\b  \b0\par
+
+\pard\widctlpar\sa159\sl252\slmult1  \par
+
+\pard\widctlpar\sa193\sl252\slmult1  \par
+
+\pard\widctlpar\li-5\sa135\sl252\slmult1\b\par
+\par
+APPLICATION : \b0\par
+
+\pard{\pntext\f5\'B7\tab}{\*\pn\pnlvlblt\pnf5\pnindent0{\pntxtb\'B7}}\widctlpar\fi-361\li706\sa162\sl252\slmult1 Used as a basic game development project for learning programming concepts. \par
+{\pntext\f5\'B7\tab}Helps students understand arrays, loops, and conditional statements. \par
+{\pntext\f5\'B7\tab}Can be extended to develop advanced games with AI (Player vs Computer). \par
+
+\pard{\pntext\f5\'B7\tab}{\*\pn\pnlvlblt\pnf5\pnindent0{\pntxtb\'B7}}\widctlpar\fi-361\li706\sa220\sl252\slmult1 Useful for improving logical thinking and problem-solving skills. \par
+
+\pard{\pntext\f5\'B7\tab}{\*\pn\pnlvlblt\pnf5\pnindent0{\pntxtb\'B7}}\widctlpar\fi-361\li706\sa203\sl252\slmult1 Can be modified into a graphical game using advanced technologies\b . \b0\par
+
+\pard{\pntext\f5\'B7\tab}{\*\pn\pnlvlblt\pnf5\pnindent0{\pntxtb\'B7}}\widctlpar\fi-361\li706\sa162\sl252\slmult1 Serves as a foundation for developing larger game applications\b . \b0\par
+
+\pard\widctlpar\sa161\sl252\slmult1\b  \b0\par
+
+\pard\widctlpar\li-5\sa128\sl252\slmult1\b\par
+CONCLUSION : \b0\par
+
+\pard\widctlpar\sa162\sl252\slmult1\f3                      \f0 The Tic Tac Toe game was successfully designed and implemented using the C programming language. The project demonstrates the use of basic programming concepts such as arrays, loops, functions, and conditional statements. It provides a simple and interactive console-based gaming experience for two players. The program correctly checks for winning and draw conditions, ensuring smooth gameplay. This mini project enhances logical thinking and problem-solving skills. It also serves as a foundation for developing more advanced games in the future. \par
+
+\pard\widctlpar\sa197\sl252\slmult1  \par
+
+\pard\widctlpar\li-5\sa131\sl252\slmult1\b\par
+\par
+FUTURE ENHANCEMENT : \b0\par
+
+\pard{\pntext\f5\'B7\tab}{\*\pn\pnlvlblt\pnf5\pnindent0{\pntxtb\'B7}}\widctlpar\fi-361\li706\sa162\sl252\slmult1 Implement Player vs Computer (AI) mode. \par
+{\pntext\f5\'B7\tab}Add a scoreboard system to track multiple game results. \par
+{\pntext\f5\'B7\tab}Include a replay option without restarting the program. \par
+{\pntext\f5\'B7\tab}Improve the user interface with better design and formatting. \par
+{\pntext\f5\'B7\tab}Develop a graphical version using advanced tools like C++ or GUI libraries. \par
+{\pntext\f5\'B7\tab}Convert the game into a mobile or web-based application. \par
+
+\pard\widctlpar\sa192\sl252\slmult1  \par
+
+\pard\widctlpar\sa162\sl252\slmult1\b  \b0\par
+
+\pard\widctlpar\sa166\sl252\slmult1\b  \b0\par
+
+\pard\widctlpar\sl252\slmult1\b  \b0\par
+
+\pard\widctlpar\li-5\sa130\sl252\slmult1\b REFERENCES : \b0\par
+
+\pard{\pntext\f5\'B7\tab}{\*\pn\pnlvlblt\pnf5\pnindent0{\pntxtb\'B7}}\widctlpar\fi-361\li706\sa162\sl252\slmult1 E. Balagurusamy, \i Programming in ANSI C\i0 , McGraw Hill Education. \par
+
+\pard{\pntext\f5\'B7\tab}{\*\pn\pnlvlblt\pnf5\pnindent0{\pntxtb\'B7}}\widctlpar\fi-361\li706\sl252\slmult1 Brian W. Kernighan and Dennis M. Ritchie, \i The C Programming Language\i0 , Prentice \par
+
+\pard\widctlpar\li731\sa162\sl252\slmult1 Hall. \par
+
+\pard{\pntext\f5\'B7\tab}{\*\pn\pnlvlblt\pnf5\pnindent0{\pntxtb\'B7}}\widctlpar\fi-361\li706\sa162\sl252\slmult1 C Programming Tutorial \endash  GeeksforGeeks ({{\field{\*\fldinst{HYPERLINK "http://www.geeksforgeeks.org/"}}{\fldrslt{\ul\cf2\cf3\ul www.geeksforgeeks.org}}}}{\f0\fs24{\field{\*\fldinst{HYPERLINK "http://www.geeksforgeeks.org/"}}{\fldrslt{\ul\cf2 )}}}}\cf0\ulnone\f0\fs24  \par
+{\pntext\f5\'B7\tab}C Programming Documentation \endash  GNU GCC Compiler Manual. \par
+
+\pard{\pntext\f5\'B7\tab}{\*\pn\pnlvlblt\pnf5\pnindent0{\pntxtb\'B7}}\widctlpar\fi-361\li706\sa191\sl252\slmult1 Class Notes and Lab Manuals on C Programming. \par
+
+\pard\sa200\sl276\slmult1\kerning0\f4\fs22\lang9\par
+}
+ 
